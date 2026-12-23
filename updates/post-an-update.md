@@ -15,7 +15,7 @@ It saves by itself, and nobody else sees it until you publish.
 
 1. Select **Publish**.
 2. Choose **Publish now**, or **Schedule** to pick a date and time.
-3. Under **Roadmap items this ships**, tick any ideas this update delivers. They move to **Shipped**, and everyone who voted for them gets an email.
+3. Under **Roadmap items this ships**, tick any ideas this update delivers. They move to **Shipped**, and the people following them get an email.
 4. The **Email** switch shows how many subscribers you have. Leave it on to send them the update when it goes live.
 5. Select **Publish now** or **Schedule** to finish.
 
