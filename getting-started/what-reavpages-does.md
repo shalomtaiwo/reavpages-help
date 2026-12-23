@@ -30,4 +30,4 @@ Customers don't need an account to read, vote or comment.
 
 ## What next
 
-Start with **Create your workspace**, then **Write and publish a page**.
+Start with [Create your workspace](create-your-workspace.md), then [Write and publish a page](../docs/write-and-publish-a-page.md).

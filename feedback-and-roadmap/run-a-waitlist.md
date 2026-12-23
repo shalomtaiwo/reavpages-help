@@ -20,7 +20,7 @@ Two options are worth a look:
 The **Share** tab has the link to your waitlist page. It also has a line of code that puts the form on your own website.
 
 <Note>
-The form on your own website needs the help button's script on the same page. See **Add the help button to your website**.
+The form on your own website needs the help button's script on the same page. See [Add the help button to your website](../website-and-tools/add-the-help-button-to-your-website.md).
 </Note>
 
 ## Let people in

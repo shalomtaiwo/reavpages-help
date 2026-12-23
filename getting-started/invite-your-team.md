@@ -33,4 +33,4 @@ The owner's role can't be changed, and the owner can't be removed.
 
 ## If you run out of places
 
-Each plan has a number of members, and open invitations count too. To add more people, cancel an invitation you don't need or see **Change your plan**.
+Each plan has a number of members, and open invitations count too. To add more people, cancel an invitation you don't need or see [Change your plan](../account/change-your-plan.md).

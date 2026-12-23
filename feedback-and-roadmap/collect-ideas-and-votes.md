@@ -4,7 +4,7 @@ Your feedback board lets customers post ideas, vote for the ones they want and c
 
 ## Share your board
 
-Open **Feedback** and select **Public board** to see it, then send customers the link. You can also put it inside your own product: see **Add the help button to your website**.
+Open **Feedback** and select **Public board** to see it, then send customers the link. You can also put it inside your own product: see [Add the help button to your website](../website-and-tools/add-the-help-button-to-your-website.md).
 
 When someone posts an idea, they leave their name and email. Only your team sees the email. People who vote can leave theirs too, but don't have to.
 

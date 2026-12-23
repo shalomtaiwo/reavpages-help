@@ -1,0 +1,59 @@
+{
+  "name": "ReavPages help",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting started",
+        "pages": [
+          "getting-started/what-reavpages-does",
+          "getting-started/create-your-workspace",
+          "getting-started/invite-your-team",
+          "getting-started/set-up-your-public-site"
+        ]
+      },
+      {
+        "group": "Docs",
+        "pages": [
+          "docs/write-and-publish-a-page",
+          "docs/organise-pages-into-sections",
+          "docs/choose-who-can-see-a-page",
+          "docs/bring-in-docs-you-already-have",
+          "docs/keep-pages-in-step-with-github",
+          "docs/review-pages-before-they-go-live"
+        ]
+      },
+      {
+        "group": "Updates",
+        "pages": [
+          "updates/post-an-update",
+          "updates/email-your-subscribers",
+          "updates/show-an-announcement"
+        ]
+      },
+      {
+        "group": "Feedback and roadmap",
+        "pages": [
+          "feedback-and-roadmap/collect-ideas-and-votes",
+          "feedback-and-roadmap/plan-on-the-roadmap",
+          "feedback-and-roadmap/run-a-waitlist"
+        ]
+      },
+      {
+        "group": "Your website and tools",
+        "pages": [
+          "website-and-tools/add-the-help-button-to-your-website",
+          "website-and-tools/let-readers-ask-ai",
+          "website-and-tools/connect-slack-discord-teams-or-linear",
+          "website-and-tools/use-the-api-and-mcp"
+        ]
+      },
+      {
+        "group": "Account",
+        "pages": [
+          "account/change-your-plan",
+          "account/choose-your-notifications"
+        ]
+      }
+    ]
+  }
+}

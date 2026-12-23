@@ -15,7 +15,7 @@ The articles for help.reavpages.com. One folder per section, one `.md` file per 
 6. [Organise pages into sections](docs/organise-pages-into-sections.md)
 7. [Choose who can see a page](docs/choose-who-can-see-a-page.md)
 8. [Bring in docs you already have](docs/bring-in-docs-you-already-have.md)
-9. [Keep a page in step with GitHub](docs/keep-a-page-in-step-with-github.md)
+9. [Keep pages in step with GitHub](docs/keep-pages-in-step-with-github.md)
 10. [Review pages before they go live](docs/review-pages-before-they-go-live.md)
 
 ### Updates
@@ -38,11 +38,15 @@ The articles for help.reavpages.com. One folder per section, one `.md` file per 
 21. [Change your plan](account/change-your-plan.md)
 22. [Choose your notifications](account/choose-your-notifications.md)
 
+## How it gets on the site
+
+ReavPages follows this repository (**Docs → Import docs → Follow a folder**). `docs.json` lists the sections and the order of the articles, so add new articles there too. This README isn't published.
+
 ## Writing an article
 
 - Start with one `# Title`. It becomes the page's title.
 - Follow it with one or two sentences on what the reader will get done.
 - Use the exact words on the screen, in **bold**, for buttons and fields.
 - Notes: `<Note>…</Note>`, `<Tip>…</Tip>`, `<Warning>…</Warning>`. Steps: a numbered list, or `<Steps>` with `<Step title="…">`.
-- Name other articles by their title and don't link to their files: links between files don't work once an article is on the site.
+- Link to other articles by their file, such as `[Invite your team](../getting-started/invite-your-team.md)`. ReavPages turns it into a link to the page.
 - Leave pictures out for now. They only load when the repository is public.

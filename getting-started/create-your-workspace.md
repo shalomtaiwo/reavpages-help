@@ -35,5 +35,5 @@ Each product can have its own workspace, with its own team, site and plan. Selec
 
 ## What next
 
-- Write your first article: see **Write and publish a page**.
-- Bring in your colleagues: see **Invite your team**.
+- Write your first article: see [Write and publish a page](../docs/write-and-publish-a-page.md).
+- Bring in your colleagues: see [Invite your team](invite-your-team.md).

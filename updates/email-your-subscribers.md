@@ -12,7 +12,7 @@ Readers who prefer a feed can use the **RSS feed** link in the same place.
 
 When you publish an update, the publish window has an **Email** switch showing how many subscribers you have. Leave it on, and they get the update when it goes live. Each update is emailed once, even if you edit it later.
 
-Announcements can go to the same people. See **Show an announcement**.
+Announcements can go to the same people. See [Show an announcement](show-an-announcement.md).
 
 ## See who's subscribed
 
