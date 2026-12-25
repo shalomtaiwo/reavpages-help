@@ -29,3 +29,5 @@ You keep the paid plan until the end of the time you've paid for, and **Billing*
 ## What a plan includes
 
 **Settings → Billing** compares the plans side by side: how many members and pages you get, your monthly AI credits, and extras such as password-protected sites and reviews.
+
+Every plan includes AI, Free too. Bigger plans get more credits each month. Translating with AI needs a plan with versions and languages.
