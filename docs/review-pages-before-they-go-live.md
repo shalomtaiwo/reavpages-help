@@ -21,7 +21,7 @@ To take it back, select **Cancel review**.
 
 ## Review a page
 
-If you're an owner or admin, find waiting pages under **Docs → Needs attention**, on the **To review** tab.
+If you're an owner or admin, find waiting pages under **Docs → Tools → Needs attention**, on the **To review** tab.
 
 1. Open the page and select **See what changed** to compare it with the live text.
 2. Then choose one:

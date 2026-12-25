@@ -16,7 +16,7 @@ We only read your repositories. We never write to them.
 
 Use this to keep all your docs on GitHub. Each folder becomes a section, and each Markdown file a page.
 
-1. Open **Docs** and select **Import docs** at the bottom of the page list.
+1. Open **Docs** and select **Tools → Import docs** at the bottom of the page list.
 2. Choose **Follow a folder**.
 3. Pick the **Repository** and **Branch**. Under **Folder**, pick where your docs are, or leave it empty for the whole repository.
 4. Select **Continue** and check the sections it found.

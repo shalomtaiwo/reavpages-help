@@ -17,7 +17,7 @@ The same page lists the questions readers asked in the last 30 days, and how man
 
 A question without an answer is usually a missing page. Select **Draft a page** next to it to start one.
 
-**Docs → Needs attention** goes further. It groups similar questions together with searches that found nothing, so you can see what to write next.
+**Docs → Tools → Needs attention** goes further. It groups similar questions together with searches that found nothing, so you can see what to write next.
 
 ## What it costs
 

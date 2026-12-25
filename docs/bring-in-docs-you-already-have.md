@@ -6,7 +6,7 @@ You can move a whole site from another tool, or bring in one page at a time. Not
 
 This works with Mintlify, GitBook, Docusaurus and Notion, and with any folder of Markdown files.
 
-1. Open **Docs** and select **Import docs** at the bottom of the page list.
+1. Open **Docs** and select **Tools → Import docs** at the bottom of the page list.
 2. Choose **Zip file** and pick your export, or choose **GitHub repository** and paste its address. The repository has to be public.
 3. Select **Continue**, then choose the sections to bring in.
 4. Leave **Publish the pages straight away** off to check everything as drafts first.
